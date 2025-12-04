@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sisteme Giriş - Ders Programı Yönetimi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Fakülte Ders Programı Yönetim Sistemi</h2>
+        <form id="login-form">
+            <div class="input-group">
+                <label for="email">E-posta (Yetkili)</label>
+                <input type="email" id="email" name="email" value="ayse.yilmaz@fakulte.edu.tr" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Şifre</label>
+                <input type="password" id="password" name="password" value="123456" required>
+            </div>
+            <button type="submit" class="btn-primary">Giriş Yap</button>
+            <p id="error-message" class="error-text"></p>
+        </form>
+        <p class="hint">Deneme Kullanıcısı: ayse.yilmaz@fakulte.edu.tr / 123456 (Bölüm Yetkilisi)</p>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

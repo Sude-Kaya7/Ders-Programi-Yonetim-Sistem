@@ -1,0 +1,47 @@
+/* frontend/style.css */
+:root {
+    --primary-color: #004d99; 
+    --secondary-color: #f39c12; 
+    --background-color: #f4f7f6;
+    --card-background: #ffffff;
+    --text-color: #333;
+    --border-color: #e0e0e0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background-color: var(--background-color); color: var(--text-color); line-height: 1.6; }
+/* Giriş (Login) Stilleri */
+.login-container { max-width: 400px; margin: 100px auto; padding: 40px; background-color: var(--card-background); border-radius: 12px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); text-align: center; }
+.login-container h2 { color: var(--primary-color); margin-bottom: 30px; font-size: 1.5em; }
+.input-group { margin-bottom: 20px; text-align: left; }
+.input-group label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 0.9em; }
+.input-group input { width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; font-size: 1em; }
+/* Buton Stilleri */
+.btn-primary { width: 100%; padding: 12px; background-color: var(--primary-color); color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 1.1em; font-weight: bold; transition: background-color 0.3s; }
+.btn-primary:hover { background-color: #003366; }
+.btn-secondary { padding: 8px 15px; background-color: #ddd; border: none; border-radius: 6px; cursor: pointer; font-size: 0.9em; }
+.error-text { color: #e74c3c; margin-top: 15px; font-weight: bold; }
+.hint { font-size: 0.8em; color: #777; margin-top: 20px; }
+/* Dashboard Stilleri */
+.app-container { display: flex; min-height: 100vh; }
+.sidebar { width: 250px; background-color: var(--primary-color); color: white; padding: 20px 0; display: flex; flex-direction: column; box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); }
+.logo { text-align: center; font-size: 1.2em; font-weight: bold; margin-bottom: 30px; padding: 0 20px; }
+.nav-menu a { display: block; padding: 12px 20px; color: rgba(255, 255, 255, 0.8); text-decoration: none; transition: background-color 0.3s, color 0.3s; border-left: 5px solid transparent; }
+.nav-menu a:hover, .nav-item.active { background-color: rgba(255, 255, 255, 0.1); color: white; border-left-color: var(--secondary-color); }
+.logout-btn { margin-top: auto; margin: 20px; padding: 10px; background-color: var(--secondary-color); color: white; border: none; border-radius: 6px; cursor: pointer; transition: background-color 0.3s; }
+.logout-btn:hover { background-color: #c9790c; }
+.main-content { flex-grow: 1; padding: 30px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 1px solid var(--border-color); padding-bottom: 15px; }
+.header h1 { font-size: 1.8em; color: var(--primary-color); }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px; }
+.card { background-color: var(--card-background); padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); }
+.stat-card h3 { font-size: 0.9em; color: #777; margin-bottom: 10px; }
+.stat-value { font-size: 2em; font-weight: bold; color: var(--primary-color); }
+.status-draft { color: var(--secondary-color); }
+.status-ok { color: #2ecc71; }
+.course-list-panel h3 { margin-bottom: 15px; border-left: 4px solid var(--secondary-color); padding-left: 10px; }
+.course-table { width: 100%; border-collapse: collapse; background-color: var(--card-background); border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); }
+.course-table th, .course-table td { padding: 12px 15px; text-align: left; border-bottom: 1px solid var(--border-color); }
+.course-table th { background-color: #f8f8f8; font-weight: bold; color: var(--primary-color); text-transform: uppercase; font-size: 0.9em; }
+.course-table tbody tr:hover { background-color: #f9f9f9; }
+.btn-sm { padding: 5px 10px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 0.8em; }
+.btn-sm:hover { background-color: #2980b9; }

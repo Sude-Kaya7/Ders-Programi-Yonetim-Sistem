@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Bölüm Yetkilisi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">YÖNETİM SİSTEMİ</div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">🏠 Ana Panel</a>
+                <a href="#" class="nav-item">🛠️ Otomatik Program Oluştur</a>
+                <a href="#" class="nav-item">✏️ Manuel Düzenleme</a>
+                <a href="#" class="nav-item">📅 Hoca Müsaitlik Girişi</a>
+                <a href="#" class="nav-item">📊 Raporlar ve Çıktılar</a>
+            </nav>
+            <button class="logout-btn" onclick="logout()">Çıkış Yap</button>
+        </aside>
+        <main class="main-content">
+            <header class="header">
+                <h1 id="user-info">Yükleniyor...</h1>
+                <div class="action-buttons">
+                    <button class="btn-secondary">Dönem Seç: 2025-2026 Güz</button>
+                </div>
+            </header>
+            <section class="dashboard-body">
+                <h2>Program Taslağı Önizlemesi</h2>
+                <div class="card-grid">
+                    <div class="card stat-card">
+                        <h3>Program Durumu</h3>
+                        <p class="stat-value status-draft">TASLAK</p>
+                    </div>
+                    <div class="card stat-card">
+                        <h3>Yerleştirilen Ders</h3>
+                        <p class="stat-value">34 / 36</p>
+                    </div>
+                    <div class="card stat-card">
+                        <h3>Çakışma Sayısı</h3>
+                        <p class="stat-value status-ok">0</p>
+                    </div>
+                </div>
+                <div class="course-list-panel">
+                    <h3>Atanan Dersler (API'den Gelen Veri)</h3>
+                    <table class="course-table" id="course-schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Kod</th>
+                                <th>Adı</th>
+                                <th>Gün/Saat</th>
+                                <th>Derslik</th>
+                                <th>Öğr. Elemanı</th>
+                                <th>İşlem</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td colspan="6">Veriler yükleniyor...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
